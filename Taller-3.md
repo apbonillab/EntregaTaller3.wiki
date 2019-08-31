@@ -1,3 +1,5 @@
+### Repositorio de grafico de pruebas:
+[https://github.com/apbonillab/EntregaTaller3](entrega)
 
 ### Gráfica comparativa
 
@@ -20,4 +22,4 @@ En las graficas se puede observar el comportamiento respecto a los frameworks, y
 Los recursos que se ahorran son a nivel de consumo de CPU y RAM, ya que al no implementarse una interfaz grafica los tiempos de respuesta aumentan, y el consumo de recursos disminuye aproximadamente un 20%.
 
 ### ¿En qué casos cree que valdría la pena ejecutar sus pruebas de esta forma?
-Para realizar regresiones, para extraer datos, cuando los cambios son minimos.
+Para realizar regresiones, para extraer datos, cuando los cambios son mínimos y no requiere validación de componentes de diseño, la prueba esta centrada en funcionalidad y eventos.
