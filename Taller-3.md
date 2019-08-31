@@ -1,5 +1,5 @@
 ### Repositorio de grafico de pruebas:
-[https://github.com/apbonillab/EntregaTaller3](entrega)
+https://github.com/apbonillab/EntregaTaller3/tree/master/monitoreo
 
 ### Gráfica comparativa
 
